@@ -1,0 +1,18 @@
+{
+  "name": "yellowbrick",
+  "version": "1.0.0",
+  "title": "مكتبة yellowbrick للغة APL",
+  "description": "تصورات تعلم الآلة. كلمات عربية للغة APL تلف حزمة yellowbrick.",
+  "entry": "yellowbrick_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yellowbrick"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yellowbrick"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yellowbrick"
+}
